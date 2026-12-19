@@ -1,0 +1,75 @@
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.exe.config
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.exe
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.pdb
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csprojAssemblyReference.cache
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Form1.resources
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Properties.Resources.resources
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csproj.GenerateResource.cache
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csproj.CoreCompileInputs.cache
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.exe
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.pdb
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.exe.config
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.exe
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.pdb
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csprojAssemblyReference.cache
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Form1.resources
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Properties.Resources.resources
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csproj.GenerateResource.cache
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csproj.CoreCompileInputs.cache
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.exe
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.pdb
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motoren\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.exe.config
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motoren\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.exe
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motoren\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.pdb
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motoren\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csprojAssemblyReference.cache
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motoren\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Form1.resources
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motoren\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Properties.Resources.resources
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motoren\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csproj.GenerateResource.cache
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motoren\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csproj.CoreCompileInputs.cache
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motoren\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.exe
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motoren\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.pdb
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motoren\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Form2.resources
+C:\Users\Jan Hendrik\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.exe.config
+C:\Users\Jan Hendrik\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.exe
+C:\Users\Jan Hendrik\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.pdb
+C:\Users\Jan Hendrik\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csproj.AssemblyReference.cache
+C:\Users\Jan Hendrik\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Form1.resources
+C:\Users\Jan Hendrik\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Form2.resources
+C:\Users\Jan Hendrik\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Properties.Resources.resources
+C:\Users\Jan Hendrik\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csproj.GenerateResource.cache
+C:\Users\Jan Hendrik\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csproj.CoreCompileInputs.cache
+C:\Users\Jan Hendrik\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.exe
+C:\Users\Jan Hendrik\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.pdb
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.exe.config
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.exe
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.pdb
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csprojAssemblyReference.cache
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Form1.resources
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Form2.resources
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Properties.Resources.resources
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csproj.GenerateResource.cache
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csproj.CoreCompileInputs.cache
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.exe
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.pdb
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand 28.04.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.exe.config
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand 28.04.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.exe
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand 28.04.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.pdb
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand 28.04.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csprojAssemblyReference.cache
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand 28.04.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Form1.resources
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand 28.04.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Form2.resources
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand 28.04.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Properties.Resources.resources
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand 28.04.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csproj.GenerateResource.cache
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand 28.04.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csproj.CoreCompileInputs.cache
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand 28.04.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.exe
+\\S1\StudentsHome$\JanHendrik.Gehrs\Data\Desktop\Projekt Motorenprüfstand 28.04.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.pdb
+\\S1\StudentsHome$\Luca.wilms1\Data\Desktop\Projekt Motorenprüfstand 05.05.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.exe.config
+\\S1\StudentsHome$\Luca.wilms1\Data\Desktop\Projekt Motorenprüfstand 05.05.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.exe
+\\S1\StudentsHome$\Luca.wilms1\Data\Desktop\Projekt Motorenprüfstand 05.05.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\x86\Debug\K8055Test.pdb
+\\S1\StudentsHome$\Luca.wilms1\Data\Desktop\Projekt Motorenprüfstand 05.05.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csprojAssemblyReference.cache
+\\S1\StudentsHome$\Luca.wilms1\Data\Desktop\Projekt Motorenprüfstand 05.05.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Form1.resources
+\\S1\StudentsHome$\Luca.wilms1\Data\Desktop\Projekt Motorenprüfstand 05.05.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Form2.resources
+\\S1\StudentsHome$\Luca.wilms1\Data\Desktop\Projekt Motorenprüfstand 05.05.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.Properties.Resources.resources
+\\S1\StudentsHome$\Luca.wilms1\Data\Desktop\Projekt Motorenprüfstand 05.05.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csproj.GenerateResource.cache
+\\S1\StudentsHome$\Luca.wilms1\Data\Desktop\Projekt Motorenprüfstand 05.05.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.csproj.CoreCompileInputs.cache
+\\S1\StudentsHome$\Luca.wilms1\Data\Desktop\Projekt Motorenprüfstand 05.05.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.exe
+\\S1\StudentsHome$\Luca.wilms1\Data\Desktop\Projekt Motorenprüfstand 05.05.2023\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\x86\Debug\K8055Test.pdb

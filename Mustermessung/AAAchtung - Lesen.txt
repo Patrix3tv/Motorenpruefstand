@@ -1,0 +1,20 @@
+
+Hier sind nur 100 Messungen (genau genommen 101, da ich den ersten Wert bei Null genommen habe) statt 200 Messungen. 
+Das Intervall war 25 ms.
+
+Die Mustermessung zeigt einen typischen "Einschwingvorgang" 
+eines Motors: Nach dem Einschalten steigt die Drehzahl
+von Null beginnend und schwingt zunächst über den vorgegebenen
+Sollwert (hier: 2400 U/min) hinweg, um sich dann langsam auf 
+den Sollwert einzuschwingen.
+
+Die erste Spalte der Textdatei sind die Drehzahlen, die zweite 
+Spalte sind die Zeiten (fortlaufend: 0-25-50 ... -2475-2500 ms).
+
+Diese Gesamtmessung dauerte also 2,5 Sekunden. Ein fest 
+vorgegebener Wert von 100 Messungen wäre schon ok (einerseits 
+genau genug und andererseits noch nicht übertrieben langsam) 200 Messungen sind noch etwas genauer in der grafischen Darstellung
+.
+Das Intervall der Abtastungen, welches sinnvoll zu wählen ist 
+(hier: 25 ms) hängt von der Art und Größe des Motors im 
+konkreten Einzelfall ab.

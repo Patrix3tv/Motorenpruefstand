@@ -1,0 +1,14 @@
+C:\Dokumente und Einstellungen\Rolf Kück\Lokale Einstellungen\Anwendungsdaten\Temporary Projects\Grafikstudien\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Dokumente und Einstellungen\Rolf Kück\Lokale Einstellungen\Anwendungsdaten\Temporary Projects\Grafikstudien\obj\x86\Debug\Grafikstudien.Form1.resources
+C:\Dokumente und Einstellungen\Rolf Kück\Lokale Einstellungen\Anwendungsdaten\Temporary Projects\Grafikstudien\obj\x86\Debug\Grafikstudien.Properties.Resources.resources
+C:\Dokumente und Einstellungen\Rolf Kück\Lokale Einstellungen\Anwendungsdaten\Temporary Projects\Grafikstudien\obj\x86\Debug\GenerateResource.read.1.tlog
+C:\Dokumente und Einstellungen\Rolf Kück\Lokale Einstellungen\Anwendungsdaten\Temporary Projects\Grafikstudien\obj\x86\Debug\GenerateResource.write.1.tlog
+C:\Dokumente und Einstellungen\Rolf Kück\Desktop\Grafikstudien\Grafikstudien\bin\Debug\Grafikstudien.exe
+C:\Dokumente und Einstellungen\Rolf Kück\Desktop\Grafikstudien\Grafikstudien\bin\Debug\Grafikstudien.pdb
+C:\Dokumente und Einstellungen\Rolf Kück\Desktop\Grafikstudien\Grafikstudien\obj\x86\Debug\ResolveAssemblyReference.cache
+C:\Dokumente und Einstellungen\Rolf Kück\Desktop\Grafikstudien\Grafikstudien\obj\x86\Debug\Grafikstudien.Form1.resources
+C:\Dokumente und Einstellungen\Rolf Kück\Desktop\Grafikstudien\Grafikstudien\obj\x86\Debug\Grafikstudien.Properties.Resources.resources
+C:\Dokumente und Einstellungen\Rolf Kück\Desktop\Grafikstudien\Grafikstudien\obj\x86\Debug\GenerateResource.read.1.tlog
+C:\Dokumente und Einstellungen\Rolf Kück\Desktop\Grafikstudien\Grafikstudien\obj\x86\Debug\GenerateResource.write.1.tlog
+C:\Dokumente und Einstellungen\Rolf Kück\Desktop\Grafikstudien\Grafikstudien\obj\x86\Debug\Grafikstudien.exe
+C:\Dokumente und Einstellungen\Rolf Kück\Desktop\Grafikstudien\Grafikstudien\obj\x86\Debug\Grafikstudien.pdb

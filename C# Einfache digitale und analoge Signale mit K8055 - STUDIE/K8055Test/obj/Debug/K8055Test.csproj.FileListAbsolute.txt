@@ -1,0 +1,83 @@
+F:\K 8055 - Demo PC soft (mit Visual C#)\K8055Test\K8055Test\obj\Debug\K8055Test.exe
+F:\K 8055 - Demo PC soft (mit Visual C#)\K8055Test\K8055Test\obj\Debug\K8055Test.pdb
+F:\K 8055 - Demo PC soft (mit Visual C#)\K8055Test\K8055Test\bin\Debug\K8055Test.exe
+F:\K 8055 - Demo PC soft (mit Visual C#)\K8055Test\K8055Test\bin\Debug\K8055Test.pdb
+F:\K 8055 - Demo PC soft (mit Visual C#)\K8055Test\K8055Test\obj\Debug\ResolveAssemblyReference.cache
+F:\K 8055 - Demo PC soft (mit Visual C#)\K8055Test\K8055Test\obj\Debug\K8055Test.Form1.resources
+F:\K 8055 - Demo PC soft (mit Visual C#)\K8055Test\K8055Test\obj\Debug\K8055Test.Properties.Resources.resources
+F:\K 8055 - Demo PC soft (mit Visual C#)\K8055Test\K8055Test\obj\Debug\GenerateResource-ResGen.read.1.tlog
+F:\K 8055 - Demo PC soft (mit Visual C#)\K8055Test\K8055Test\obj\Debug\GenerateResource-ResGen.write.1.tlog
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# - Versionen\C# K 8055 - Demo PC soft (mit Visual C#) - NUR HERSTELLERPROGRAMME !!!)\Einfache digitale und analoge Signale lesen und schreiben - STUDIE\K8055Test\bin\Debug\K8055Test.exe.config
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# - Versionen\C# K 8055 - Demo PC soft (mit Visual C#) - NUR HERSTELLERPROGRAMME !!!)\Einfache digitale und analoge Signale lesen und schreiben - STUDIE\K8055Test\obj\Debug\K8055Test.exe
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# - Versionen\C# K 8055 - Demo PC soft (mit Visual C#) - NUR HERSTELLERPROGRAMME !!!)\Einfache digitale und analoge Signale lesen und schreiben - STUDIE\K8055Test\obj\Debug\K8055Test.pdb
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# - Versionen\C# K 8055 - Demo PC soft (mit Visual C#) - NUR HERSTELLERPROGRAMME !!!)\Einfache digitale und analoge Signale lesen und schreiben - STUDIE\K8055Test\obj\Debug\ResolveAssemblyReference.cache
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# - Versionen\C# K 8055 - Demo PC soft (mit Visual C#) - NUR HERSTELLERPROGRAMME !!!)\Einfache digitale und analoge Signale lesen und schreiben - STUDIE\K8055Test\obj\Debug\K8055Test.Form1.resources
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# - Versionen\C# K 8055 - Demo PC soft (mit Visual C#) - NUR HERSTELLERPROGRAMME !!!)\Einfache digitale und analoge Signale lesen und schreiben - STUDIE\K8055Test\obj\Debug\K8055Test.Properties.Resources.resources
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# - Versionen\C# K 8055 - Demo PC soft (mit Visual C#) - NUR HERSTELLERPROGRAMME !!!)\Einfache digitale und analoge Signale lesen und schreiben - STUDIE\K8055Test\obj\Debug\GenerateResource-ResGen.read.1.tlog
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# - Versionen\C# K 8055 - Demo PC soft (mit Visual C#) - NUR HERSTELLERPROGRAMME !!!)\Einfache digitale und analoge Signale lesen und schreiben - STUDIE\K8055Test\obj\Debug\GenerateResource.read.1.tlog
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# - Versionen\C# K 8055 - Demo PC soft (mit Visual C#) - NUR HERSTELLERPROGRAMME !!!)\Einfache digitale und analoge Signale lesen und schreiben - STUDIE\K8055Test\obj\Debug\GenerateResource-ResGen.write.1.tlog
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# - Versionen\C# K 8055 - Demo PC soft (mit Visual C#) - NUR HERSTELLERPROGRAMME !!!)\Einfache digitale und analoge Signale lesen und schreiben - STUDIE\K8055Test\obj\Debug\GenerateResource.write.1.tlog
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# - Versionen\C# K 8055 - Demo PC soft (mit Visual C#) - NUR HERSTELLERPROGRAMME !!!)\Einfache digitale und analoge Signale lesen und schreiben - STUDIE\K8055Test\bin\Debug\K8055Test.exe
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# - Versionen\C# K 8055 - Demo PC soft (mit Visual C#) - NUR HERSTELLERPROGRAMME !!!)\Einfache digitale und analoge Signale lesen und schreiben - STUDIE\K8055Test\bin\Debug\K8055Test.pdb
+C:\Dokumente und Einstellungen\kk\Desktop\C# Einfache digitale und analoge Signale lesen und schreiben - STUDIE\K8055Test\bin\Debug\K8055Test.exe.config
+C:\Dokumente und Einstellungen\kk\Desktop\C# Einfache digitale und analoge Signale lesen und schreiben - STUDIE\K8055Test\obj\Debug\K8055Test.exe
+C:\Dokumente und Einstellungen\kk\Desktop\C# Einfache digitale und analoge Signale lesen und schreiben - STUDIE\K8055Test\obj\Debug\K8055Test.pdb
+C:\Dokumente und Einstellungen\kk\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\Debug\K8055Test.exe.config
+C:\Dokumente und Einstellungen\kk\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.exe
+C:\Dokumente und Einstellungen\kk\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.pdb
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\Debug\K8055Test.exe.config
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.exe
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.pdb
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\Debug\K8055Test.exe
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\Debug\K8055Test.pdb
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\ResolveAssemblyReference.cache
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.Form1.resources
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.Properties.Resources.resources
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\GenerateResource-ResGen.read.1.tlog
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\GenerateResource.read.1.tlog
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\GenerateResource-ResGen.write.1.tlog
+E:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\GenerateResource.write.1.tlog
+F:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\Debug\K8055Test.exe.config
+F:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.exe
+F:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.pdb
+F:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\Debug\K8055Test.exe
+F:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\Debug\K8055Test.pdb
+F:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\ResolveAssemblyReference.cache
+F:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.Form1.resources
+F:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.Properties.Resources.resources
+F:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\GenerateResource-ResGen.read.1.tlog
+F:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\GenerateResource.read.1.tlog
+F:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\GenerateResource-ResGen.write.1.tlog
+F:\ZZZ Praktische Prüfung (Info-Ordner)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\GenerateResource.write.1.tlog
+C:\Dokumente und Einstellungen\kk\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\Debug\K8055Test.exe
+C:\Dokumente und Einstellungen\kk\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\Debug\K8055Test.pdb
+C:\Dokumente und Einstellungen\kk\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\ResolveAssemblyReference.cache
+C:\Dokumente und Einstellungen\kk\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.Form1.resources
+C:\Dokumente und Einstellungen\kk\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.Properties.Resources.resources
+C:\Dokumente und Einstellungen\kk\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\GenerateResource-ResGen.read.1.tlog
+C:\Dokumente und Einstellungen\kk\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\GenerateResource.read.1.tlog
+C:\Dokumente und Einstellungen\kk\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\GenerateResource-ResGen.write.1.tlog
+C:\Dokumente und Einstellungen\kk\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\GenerateResource.write.1.tlog
+F:\Schule\Visual Basic NET\Projekte\Info-Ordner - GESAMTSAMMLUNG\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\Debug\K8055Test.exe.config
+F:\Schule\Visual Basic NET\Projekte\Info-Ordner - GESAMTSAMMLUNG\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.exe
+F:\Schule\Visual Basic NET\Projekte\Info-Ordner - GESAMTSAMMLUNG\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.pdb
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\Debug\K8055Test.exe.config
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\Debug\K8055Test.exe
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\Debug\K8055Test.pdb
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.csprojAssemblyReference.cache
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.Form1.resources
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.Properties.Resources.resources
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.csproj.GenerateResource.cache
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.csproj.CoreCompileInputs.cache
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.exe
+C:\Users\Rolf Kück\Desktop\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.pdb
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\Debug\K8055Test.exe.config
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\Debug\K8055Test.exe
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\bin\Debug\K8055Test.pdb
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.csprojAssemblyReference.cache
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.Form1.resources
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.Properties.Resources.resources
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.csproj.GenerateResource.cache
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.csproj.CoreCompileInputs.cache
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.exe
+D:\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# Einfache digitale und analoge Signale mit K8055 - STUDIE\K8055Test\obj\Debug\K8055Test.pdb

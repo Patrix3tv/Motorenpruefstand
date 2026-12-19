@@ -1,0 +1,27 @@
+E:\Grafik\Grafik\obj\x86\Debug\ResolveAssemblyReference.cache
+E:\Grafik\Grafik\obj\x86\Debug\Grafik.Form1.resources
+E:\Grafik\Grafik\obj\x86\Debug\Grafik.Properties.Resources.resources
+E:\Grafik\Grafik\obj\x86\Debug\GenerateResource.read.1.tlog
+E:\Grafik\Grafik\obj\x86\Debug\GenerateResource.write.1.tlog
+E:\Grafik\Grafik\bin\Debug\Grafik.exe
+E:\Grafik\Grafik\bin\Debug\Grafik.pdb
+E:\Grafik\Grafik\obj\x86\Debug\Grafik.exe
+E:\Grafik\Grafik\obj\x86\Debug\Grafik.pdb
+E:\C# Grafische Darstellung f(x) - STUDIE (mit Umrechnung auf Pixel)\Grafik\obj\x86\Debug\Grafik.exe
+E:\C# Grafische Darstellung f(x) - STUDIE (mit Umrechnung auf Pixel)\Grafik\obj\x86\Debug\Grafik.pdb
+E:\C# Grafische Darstellung f(x) - STUDIE (mit Umrechnung auf Pixel)\Grafik\bin\Debug\Grafik.exe
+E:\C# Grafische Darstellung f(x) - STUDIE (mit Umrechnung auf Pixel)\Grafik\bin\Debug\Grafik.pdb
+E:\C# Grafische Darstellung f(x) - STUDIE (mit Umrechnung auf Pixel)\Grafik\obj\x86\Debug\ResolveAssemblyReference.cache
+E:\C# Grafische Darstellung f(x) - STUDIE (mit Umrechnung auf Pixel)\Grafik\obj\x86\Debug\Grafik.Form1.resources
+E:\C# Grafische Darstellung f(x) - STUDIE (mit Umrechnung auf Pixel)\Grafik\obj\x86\Debug\Grafik.Properties.Resources.resources
+E:\C# Grafische Darstellung f(x) - STUDIE (mit Umrechnung auf Pixel)\Grafik\obj\x86\Debug\GenerateResource.read.1.tlog
+E:\C# Grafische Darstellung f(x) - STUDIE (mit Umrechnung auf Pixel)\Grafik\obj\x86\Debug\GenerateResource.write.1.tlog
+F:\C# Grafische Darstellung f(x) - STUDIE (mit Umrechnung auf Pixel)\Grafik\obj\x86\Debug\Grafik.exe
+F:\C# Grafische Darstellung f(x) - STUDIE (mit Umrechnung auf Pixel)\Grafik\obj\x86\Debug\Grafik.pdb
+F:\C# Grafische Darstellung f(x) - STUDIE (mit Umrechnung auf Pixel)\Grafik\bin\Debug\Grafik.exe
+F:\C# Grafische Darstellung f(x) - STUDIE (mit Umrechnung auf Pixel)\Grafik\bin\Debug\Grafik.pdb
+F:\C# Grafische Darstellung f(x) - STUDIE (mit Umrechnung auf Pixel)\Grafik\obj\x86\Debug\ResolveAssemblyReference.cache
+F:\C# Grafische Darstellung f(x) - STUDIE (mit Umrechnung auf Pixel)\Grafik\obj\x86\Debug\Grafik.Form1.resources
+F:\C# Grafische Darstellung f(x) - STUDIE (mit Umrechnung auf Pixel)\Grafik\obj\x86\Debug\Grafik.Properties.Resources.resources
+F:\C# Grafische Darstellung f(x) - STUDIE (mit Umrechnung auf Pixel)\Grafik\obj\x86\Debug\GenerateResource.read.1.tlog
+F:\C# Grafische Darstellung f(x) - STUDIE (mit Umrechnung auf Pixel)\Grafik\obj\x86\Debug\GenerateResource.write.1.tlog

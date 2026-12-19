@@ -1,0 +1,40 @@
+F:\Schule\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\bin\Debug\Textdateien mit FileStream.exe
+F:\Schule\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\bin\Debug\Textdateien mit FileStream.pdb
+F:\Schule\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\ResolveAssemblyReference.cache
+F:\Schule\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\Textdateien_mit_FileStream.Form1.resources
+F:\Schule\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\Textdateien_mit_FileStream.Properties.Resources.resources
+F:\Schule\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\GenerateResource.read.1.tlog
+F:\Schule\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\GenerateResource.write.1.tlog
+F:\Schule\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\Textdateien mit FileStream.exe
+F:\Schule\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\Textdateien mit FileStream.pdb
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\Textdateien mit FileStream.exe
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\Textdateien mit FileStream.pdb
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\bin\Debug\Textdateien mit FileStream.exe
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\bin\Debug\Textdateien mit FileStream.pdb
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\ResolveAssemblyReference.cache
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\Textdateien_mit_FileStream.Form1.resources
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\Textdateien_mit_FileStream.Properties.Resources.resources
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\GenerateResource.read.1.tlog
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\GenerateResource.write.1.tlog
+D:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\Textdateien mit FileStream.exe
+D:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\Textdateien mit FileStream.pdb
+D:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\bin\Debug\Textdateien mit FileStream.exe
+D:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\bin\Debug\Textdateien mit FileStream.pdb
+D:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\Textdateien_mit_FileStream.Form1.resources
+D:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\Textdateien_mit_FileStream.Properties.Resources.resources
+D:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\GenerateResource.read.1.tlog
+D:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\C#\Eigene Programme\9 Sequenzielle Textdateien\Textdateien mit FileStream\Textdateien mit FileStream\obj\x86\Debug\GenerateResource.write.1.tlog
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\Visual Basic NET\Projekte\Neuer Ordner\Textdateien mit FileStream - SCHÜLERORDNER\Textdateien mit FileStream\obj\x86\Debug\Textdateien mit FileStream.exe
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\Visual Basic NET\Projekte\Neuer Ordner\Textdateien mit FileStream - SCHÜLERORDNER\Textdateien mit FileStream\obj\x86\Debug\Textdateien mit FileStream.pdb
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\Visual Basic NET\Projekte\Neuer Ordner\Textdateien mit FileStream - SCHÜLERORDNER\Textdateien mit FileStream\bin\Debug\Textdateien mit FileStream.exe
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\Visual Basic NET\Projekte\Neuer Ordner\Textdateien mit FileStream - SCHÜLERORDNER\Textdateien mit FileStream\bin\Debug\Textdateien mit FileStream.pdb
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\Visual Basic NET\Projekte\Neuer Ordner\Textdateien mit FileStream - SCHÜLERORDNER\Textdateien mit FileStream\obj\x86\Debug\ResolveAssemblyReference.cache
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\Visual Basic NET\Projekte\Neuer Ordner\Textdateien mit FileStream - SCHÜLERORDNER\Textdateien mit FileStream\obj\x86\Debug\Textdateien_mit_FileStream.Form1.resources
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\Visual Basic NET\Projekte\Neuer Ordner\Textdateien mit FileStream - SCHÜLERORDNER\Textdateien mit FileStream\obj\x86\Debug\Textdateien_mit_FileStream.Properties.Resources.resources
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\Visual Basic NET\Projekte\Neuer Ordner\Textdateien mit FileStream - SCHÜLERORDNER\Textdateien mit FileStream\obj\x86\Debug\GenerateResource.read.1.tlog
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\Visual Basic NET\Projekte\Neuer Ordner\Textdateien mit FileStream - SCHÜLERORDNER\Textdateien mit FileStream\obj\x86\Debug\GenerateResource.write.1.tlog
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\Visual Basic NET\Projekte\C# - TextStream-Textdateien (Infoblatt und Beispielprogramm)\Textdateien mit FileStream\obj\x86\Debug\Textdateien mit FileStream.exe
+E:\### SCHULE ###  (Sicherheitskopie - Stand April 2010)\Visual Basic NET\Projekte\C# - TextStream-Textdateien (Infoblatt und Beispielprogramm)\Textdateien mit FileStream\obj\x86\Debug\Textdateien mit FileStream.pdb
+E:\# SCHULE #\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# - Textdateien lesen und schreiben (TextStream)\Textdateien mit FileStream\obj\x86\Debug\Textdateien mit FileStream.exe
+E:\# SCHULE #\Visual Basic NET\Projekte\Motorenprüfstand (Infos)\C# - Textdateien lesen und schreiben (TextStream)\Textdateien mit FileStream\obj\x86\Debug\Textdateien mit FileStream.pdb
